@@ -1,6 +1,6 @@
 # Prize or task? · جائزة أم مهمة؟
 
-A party game in Arabic for a big screen. A name comes up, that person picks a number, and the number hides either a prize or a task.
+A party game in Arabic for a big screen. A name comes up, that person picks a number, and the number hides either a prize or a task. [Play it](https://eng-rahafa.github.io/prize-or-task/)
 
 - Add your own names, questions, prizes and tasks before you start
 - Prize numbers ask a question first
